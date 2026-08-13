@@ -3,6 +3,23 @@
 ![thumbnail](<https://github.com/o-oo-gote510/Math-Controller-Addon/blob/main/images/thumbnail_01_1_1.png?raw=true>)
 ## (Japanese & English)
 ![img3](<https://github.com/o-oo-gote510/Math-Controller-Addon/blob/main/images/img3.png?raw=true>)
+
+---
+# Wernig: for Blender 5.0+
+
+### A serious bug has been discovered in this add-on.   
+### In Blender 5.0+, copying nodes from this add-on causes Blender to crash immediately. There may also be other potential issues that have not yet been discovered.
+
+### I sincerely apologize to any users who have experienced problems because of this bug.
+
+### I am currently working on fixing it. Please wait for the next update.
+
+
+---
+
+
+
+
 ## 説明 / Overview
 　このアドオンは、記入した数式の通りに数値計算をする拡張mathノード「**Math Controller**」を追加します。  
 Math Controllerは内部に数式ノード群を生成するカスタムグループノードです。  
