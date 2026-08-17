@@ -5,7 +5,7 @@
 ![img3](<https://github.com/o-oo-gote510/Math-Controller-Addon/blob/main/images/img3.png?raw=true>)
 
 ---
-# Wernig: for Blender 5.0+
+# Warnig: for Blender 5.0+
 
 ### A serious bug has been discovered in this add-on.   
 ### In Blender 5.0+, copying nodes from this add-on causes Blender to crash immediately. There may also be other potential issues that have not yet been discovered.
